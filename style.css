@@ -49,6 +49,11 @@ nav a, header a {
 	transition: color .2s ease, transform .2s ease;
 }
 
+nav a.btn-outline-light {
+	color: var(--ink);
+	border-color: var(--ink);
+}
+
 nav a:hover, header a:hover { color: var(--orange); }
 
 main {
@@ -97,6 +102,22 @@ button:hover, .button:hover, input[type='submit']:hover {
 .hero h1 { max-width: 780px; }
 .hero p { max-width: 620px; font-size: 1.1rem; }
 
+.birthday-content {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 3rem;
+}
+
+.birthday-text {
+	flex: 1;
+}
+
+#Hei {
+	width: min(280px, 35vw);
+	flex-shrink: 0;
+}
+
 .card, article, section {
 	border-radius: 1.25rem;
 }
@@ -136,4 +157,22 @@ footer {
 	nav { align-items: flex-start; flex-direction: column; }
 	main { padding: 3rem 0; }
 	.hero { padding: 3rem 1.5rem; }
+	.birthday-content { flex-direction: column; gap: 1.5rem; }
+	#Hei { width: min(280px, 75vw); }
+}
+
+#msg {
+	  margin-left: 200px;
+	  margin-right: 200px;
+}
+
+#msg h1 {
+	  text-align: center;
+}
+
+@media (max-width: 700px) {
+	#msg {
+		margin-left: 30px;
+		margin-right: 30px;
+	}
 }

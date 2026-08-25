@@ -1,4 +1,17 @@
 document.addEventListener("DOMContentLoaded", () => {
+	const backgroundMusic = document.getElementById("backgroundMusic");
+	if (backgroundMusic) {
+		const startMusic = () => {
+			backgroundMusic.play().catch(() => {
+				// Browsers may require a user interaction before audible playback.
+			});
+		};
+
+		startMusic();
+		document.addEventListener("pointerdown", startMusic, { once: true });
+		document.addEventListener("keydown", startMusic, { once: true });
+	}
+
 	// Add a small back-to-top control without requiring any HTML changes.
 	const topButton = document.createElement("button");
 	topButton.type = "button";
